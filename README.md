@@ -1,94 +1,98 @@
-<div align="center">
+# Hi, I'm Kyaw 👋
  
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:06080c,55:0c2231,100:38a9e0&text=Kyaw%20Myo%20Khant&fontColor=f5ede0&fontSize=58&fontAlignY=38&desc=Junior%20Web%20Developer%20and%20QA%20Tester&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Kyaw Myo Khant, Junior Web Developer and QA Tester">
+[![I build web apps, then I try to break them, then I fix what broke](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=38BDF8&vCenter=true&width=560&height=40&lines=I%20build%20web%20apps;then%20I%20try%20to%20break%20them;then%20I%20fix%20what%20broke;currently%3A%20shipping%20Carethia)](https://kyawmyokhant.com)
  
-**I build it, test it, and catch the risks before users do.**<br>
-Bangkok, Thailand
+Junior web developer and QA tester in Bangkok 🇹🇭 You can also call me Phillip.
  
-<a href="https://kyawmyokhant.com"><img src="https://img.shields.io/badge/Portfolio-38a9e0?style=for-the-badge" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/kyaw-myo-khant"><img src="https://img.shields.io/badge/LinkedIn-0a1017?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:kyawmk787@gmail.com"><img src="https://img.shields.io/badge/Email_me-0a1017?style=for-the-badge&logo=gmail&logoColor=38a9e0" alt="Email me"></a>
-<a href="https://drive.google.com/file/d/1Re8ob6eM1nZzKkbmmmop3BqGll9Czou5/view"><img src="https://img.shields.io/badge/Download_CV-0a1017?style=for-the-badge" alt="Download CV"></a>
+[![kyawmyokhant.com](https://img.shields.io/badge/kyawmyokhant.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://kyawmyokhant.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/kyaw-myo-khant)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kyawmk787@gmail.com)
+[![CV](https://img.shields.io/badge/CV-444444?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Re8ob6eM1nZzKkbmmmop3BqGll9Czou5/view)
  
-</div>
+```ts
+const kyaw = {
+  role: ["web developer", "QA tester"],
+  building: "Carethia",
+  speaks: ["English", "Burmese", "some Chinese"],
+  studied: "BSc in ICT, 2026",
+  openTo: ["dev", "QA", "freelance"],
+  status: "in need of coffee",
+};
+```
  
-## About
+### What I'm up to
  
-I'm Kyaw, also known as Phillip. I build and test web products with Next.js, Firebase, Supabase and Vercel. Right now I'm co-founder and technical lead of [Carethia](https://www.carethia.com), where I built the API, the PostgreSQL data layer and the logic that matches families with caregivers.
+- 🔭 Building [**Carethia**](https://www.carethia.com), which matches families with verified caregivers. I'm co-founder and tech lead.
+- 🤝 Volunteering as a technical manager at [Develop for Good](https://developforgood.org), on a website for a nonprofit
+- 🤖 Playing with MCP: I built a server that lets AI assistants edit [my own site](https://kyawmyokhant.com)
+- 💬 Ask me about Next.js, Firebase, MCP servers or getting started with Arduino
  
-I look for what breaks early: user flows and edge cases in the product, pricing and trust in the business behind it. Three years of teaching C++, Python and Arduino to beginners taught me to test things until they work for someone else.
+### Things I've made
  
-**Available now** for junior developer and QA work. I speak English, Burmese and conversational Chinese.
+- ✊ [**Rock Paper Scissors AI**](https://github.com/KyawMyo78/rock-paper-scissor-with-python): plays through your webcam and reacts to your face
+- 🌾 **ChaonaNext**: a marketplace for agricultural waste, built at a hackathon
+- 🍀 [**Ask AP's Clover**](https://www.ayephyothetchaw.com/): a chatbot on the portfolio I built for a friend
+- 😊 **Mood check-in kiosk**: a Raspberry Pi, a touchscreen and a camera that my university department used daily
  
-## Projects
+### Tools I use
  
-<table>
-<tr>
-<td width="50%" valign="top">
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
  
-### [Carethia](https://www.carethia.com)
-Marketplace connecting families with verified caregivers. Live and in development. I'm co-founder and technical lead.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
  
-`Next.js` `TypeScript` `PostgreSQL` `Neon`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
  
-</td>
-<td width="50%" valign="top">
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
  
-### [Portfolio Platform](https://kyawmyokhant.com)
-Public site, admin dashboard and a Gemini assistant that reads the content.
+### Activity
  
-`Next.js` `Firebase` `Tailwind CSS` `Gemini API`
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=KyawMyo78&theme=tokyo-night&hide_border=true&area=true)](https://github.com/KyawMyo78)
  
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<p>
+  <img src="https://streak-stats.demolab.com?user=KyawMyo78&theme=tokyonight&hide_border=true" height="170" alt="Contribution streak">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KyawMyo78&theme=tokyonight" height="170" alt="Top languages by repo">
+</p>
  
-### Portfolio MCP Server
-Lets AI assistants update my live site by request. Every change is logged and undoable.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KyawMyo78/KyawMyo78/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/KyawMyo78/KyawMyo78/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph">
+</picture>
  
-`MCP` `Next.js` `Firebase` `Vercel`
+<details>
+<summary><b>🏆 Competitions</b></summary>
+<br>
  
-</td>
-<td width="50%" valign="top">
+- 🥉 2nd runner-up, Startup Weekend Women 2026 (this became Carethia)
+- 🥉 2nd runner-up, university startup competition 2023, with Skillverse
+- Finalist, SDGs Youth Public Policy Innovation Challenge
+- PIM Inter Hackathon 2024, and CCD Case Cracking 2024 and 2025
  
-### ChaonaNext
-Bilingual marketplace for agricultural waste, with CO2 tracking. Built at a 2025 hackathon as technical lead.
+</details>
  
-`Next.js` `Firebase` `Tailwind CSS` `Vercel`
+<details>
+<summary><b>💼 Where I've worked</b></summary>
+<br>
  
-</td>
-</tr>
-</table>
+- **Carethia**, co-founder and technical lead (2026 to now)
+- **Develop for Good**, student technical manager, volunteer (2026 to now)
+- **Rangsit University ICT**, teaching assistant intern (2024)
+- **IT&CMA and CTW APAC**, event IT assistant intern (2023)
+- **Youth Career Institute**, programming tutor (2020 to 2023)
  
-**Also built**
- 
-- [Rock Paper Scissors AI](https://github.com/KyawMyo78/rock-paper-scissor-with-python): reads your hand gestures and facial expressions through a webcam, using Python, OpenCV and MediaPipe
-- [Aye Phyo Thet Chaw's portfolio](https://www.ayephyothetchaw.com/): a friend's site with a chatbot that answers visitors' questions about her work
- 
-## Stack
- 
-| | |
-| :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,figma,flutter" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS, Figma, Flutter"> |
-| **Backend & data** | <img src="https://skillicons.dev/icons?i=nodejs,python,postgres,mysql,firebase,supabase,vercel" alt="Node.js, Python, PostgreSQL, MySQL, Firebase, Supabase, Vercel"> |
-| **AI & hardware** | <img src="https://skillicons.dev/icons?i=opencv,arduino,raspberrypi,cpp" alt="OpenCV, Arduino, Raspberry Pi, C++"> plus MCP, Gemini API and MediaPipe |
-| **Testing & tools** | <img src="https://skillicons.dev/icons?i=git,github,linux" alt="Git, GitHub, Linux"> plus end-to-end and cross-device testing |
- 
-## Experience
- 
-| When | Role | What I did |
-| :--- | :--- | :--- |
-| Since&nbsp;2026 | **Co-founder & Technical Lead**, [Carethia](https://www.carethia.com) | Lead development, from data layer to product risk |
-| Since&nbsp;2026 | **Student Technical Manager**, [Develop for Good](https://developforgood.org) | Co-lead a volunteer team building a nonprofit's website |
-| 2024 | **Teaching Assistant intern**, Rangsit University ICT | Built an AI staff check-in kiosk that staff used daily, on a Raspberry Pi 4 |
-| 2020&#8209;2023 | **Programming Tutor**, Youth Career Institute | Taught C++, Python and Arduino to beginners |
- 
-**Education:** BSc in ICT, Rangsit University, 2026. First Class Honours, GPA 3.8.
- 
-## Recognition
- 
-- **2nd Runner-Up**, Startup Weekend Women 2026, with Careverse (now Carethia)
-- **Finalist**, SDGs Youth Public Policy Innovation Challenge, leading a team of five
-- **2nd Runner-Up**, university startup competition 2023, leading Skillverse
+</details>
  
