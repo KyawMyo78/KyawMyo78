@@ -1,120 +1,94 @@
-# � Hi there, I'm Kyaw Myo Khant!
-
 <div align="center">
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=440&lines=Full+Stack+Developer;Mobile+App+Developer;React+%26+React+Native+Expert;Always+Learning+New+Technologies)
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:06080c,55:0c2231,100:38a9e0&text=Kyaw%20Myo%20Khant&fontColor=f5ede0&fontSize=58&fontAlignY=38&desc=Junior%20Web%20Developer%20and%20QA%20Tester&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Kyaw Myo Khant, Junior Web Developer and QA Tester">
+ 
+**I build it, test it, and catch the risks before users do.**<br>
+Bangkok, Thailand
+ 
+<a href="https://kyawmyokhant.com"><img src="https://img.shields.io/badge/Portfolio-38a9e0?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/kyaw-myo-khant"><img src="https://img.shields.io/badge/LinkedIn-0a1017?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:kyawmk787@gmail.com"><img src="https://img.shields.io/badge/Email_me-0a1017?style=for-the-badge&logo=gmail&logoColor=38a9e0" alt="Email me"></a>
+<a href="https://drive.google.com/file/d/1Re8ob6eM1nZzKkbmmmop3BqGll9Czou5/view"><img src="https://img.shields.io/badge/Download_CV-0a1017?style=for-the-badge" alt="Download CV"></a>
+ 
 </div>
-
-## 🚀 About Me
-
-I'm a passionate **Full Stack Developer** with expertise in modern web and mobile technologies. I love building innovative solutions that make a difference and am constantly exploring new technologies to enhance my skill set.
-
-- � I'm currently working on **exciting full-stack projects**
-- 🌱 I'm always learning **new frameworks and technologies**
-- � I enjoy solving **complex problems** with elegant solutions
-- 📱 Specialized in **React Native** and **cross-platform development**
-- 🎯 Goal: Building impactful applications that enhance user experiences
-
-## 🛠️ Tech Stack
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kyaw-Myo-Khant&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kyaw-Myo-Khant&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Kyaw-Myo-Khant&theme=tokyonight&hide_border=true)
-
-</div>
-
-## 🏆 Featured Projects
-
-### 🌐 [Personal Portfolio Website](https://kyawmyokhant-portfolio.vercel.app)
-> A modern, responsive portfolio built with Next.js 14, TypeScript, and Firebase
-- **Tech Stack**: Next.js, TypeScript, Tailwind CSS, Firebase
-- **Features**: Dynamic content management, responsive design, contact form
-- **Highlights**: Admin dashboard, SEO optimized, mobile-first approach
-
-### 📱 Mobile Applications
-> Cross-platform mobile apps built with React Native and Flutter
-- **React Native**: E-commerce apps, social media platforms
-- **Flutter**: Business applications, productivity tools
-- **Features**: Real-time data, push notifications, offline support
-
-### 🔧 Full Stack Web Applications
-> Modern web applications with robust backend systems
-- **Frontend**: React, Next.js, responsive design
-- **Backend**: Node.js, Express, RESTful APIs
-- **Database**: Firebase, MongoDB, PostgreSQL
-
-## 📈 Activity Graph
-
-[![Kyaw Myo Khant's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Kyaw-Myo-Khant&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-## 🎯 Current Focus
-
-- 🚀 Building scalable **full-stack applications**
-- 📱 Mastering **React Native** and **Flutter**
-- ☁️ Learning **cloud technologies** and **DevOps**
-- 🤝 Contributing to **open source** projects
-- 📚 Staying updated with **latest tech trends**
-
-## 🌟 Fun Facts
-
-- 💻 I code in **multiple languages** and love learning new ones
-- 🎨 I believe in **clean code** and **beautiful user interfaces**
-- 🔄 I enjoy **continuous learning** and **sharing knowledge**
-- 🌍 I'm interested in **technology that makes a global impact**
-- ⚡ Fun fact: I can debug code faster than I can find my keys!
-
-## 📫 Let's Connect!
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://kyawmyokhant.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kyaw-myo-khant)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kyaw-Myo-Khant)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 *"Code is poetry written in logic"*
-
-![Profile Views](https://komarev.com/ghpvc/?username=Kyaw-Myo-Khant&color=blueviolet&style=for-the-badge)
-
-**Thanks for visiting my profile! Let's build something amazing together! 🚀**
-
-</div>
+ 
+## About
+ 
+I'm Kyaw, also known as Phillip. I build and test web products with Next.js, Firebase, Supabase and Vercel. Right now I'm co-founder and technical lead of [Carethia](https://www.carethia.com), where I built the API, the PostgreSQL data layer and the logic that matches families with caregivers.
+ 
+I look for what breaks early: user flows and edge cases in the product, pricing and trust in the business behind it. Three years of teaching C++, Python and Arduino to beginners taught me to test things until they work for someone else.
+ 
+**Available now** for junior developer and QA work. I speak English, Burmese and conversational Chinese.
+ 
+## Projects
+ 
+<table>
+<tr>
+<td width="50%" valign="top">
+ 
+### [Carethia](https://www.carethia.com)
+Marketplace connecting families with verified caregivers. Live and in development. I'm co-founder and technical lead.
+ 
+`Next.js` `TypeScript` `PostgreSQL` `Neon`
+ 
+</td>
+<td width="50%" valign="top">
+ 
+### [Portfolio Platform](https://kyawmyokhant.com)
+Public site, admin dashboard and a Gemini assistant that reads the content.
+ 
+`Next.js` `Firebase` `Tailwind CSS` `Gemini API`
+ 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+ 
+### Portfolio MCP Server
+Lets AI assistants update my live site by request. Every change is logged and undoable.
+ 
+`MCP` `Next.js` `Firebase` `Vercel`
+ 
+</td>
+<td width="50%" valign="top">
+ 
+### ChaonaNext
+Bilingual marketplace for agricultural waste, with CO2 tracking. Built at a 2025 hackathon as technical lead.
+ 
+`Next.js` `Firebase` `Tailwind CSS` `Vercel`
+ 
+</td>
+</tr>
+</table>
+ 
+**Also built**
+ 
+- [Rock Paper Scissors AI](https://github.com/KyawMyo78/rock-paper-scissor-with-python): reads your hand gestures and facial expressions through a webcam, using Python, OpenCV and MediaPipe
+- [Aye Phyo Thet Chaw's portfolio](https://www.ayephyothetchaw.com/): a friend's site with a chatbot that answers visitors' questions about her work
+ 
+## Stack
+ 
+| | |
+| :--- | :--- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,figma,flutter" alt="Next.js, React, TypeScript, JavaScript, Tailwind CSS, Figma, Flutter"> |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=nodejs,python,postgres,mysql,firebase,supabase,vercel" alt="Node.js, Python, PostgreSQL, MySQL, Firebase, Supabase, Vercel"> |
+| **AI & hardware** | <img src="https://skillicons.dev/icons?i=opencv,arduino,raspberrypi,cpp" alt="OpenCV, Arduino, Raspberry Pi, C++"> plus MCP, Gemini API and MediaPipe |
+| **Testing & tools** | <img src="https://skillicons.dev/icons?i=git,github,linux" alt="Git, GitHub, Linux"> plus end-to-end and cross-device testing |
+ 
+## Experience
+ 
+| When | Role | What I did |
+| :--- | :--- | :--- |
+| Since&nbsp;2026 | **Co-founder & Technical Lead**, [Carethia](https://www.carethia.com) | Lead development, from data layer to product risk |
+| Since&nbsp;2026 | **Student Technical Manager**, [Develop for Good](https://developforgood.org) | Co-lead a volunteer team building a nonprofit's website |
+| 2024 | **Teaching Assistant intern**, Rangsit University ICT | Built an AI staff check-in kiosk that staff used daily, on a Raspberry Pi 4 |
+| 2020&#8209;2023 | **Programming Tutor**, Youth Career Institute | Taught C++, Python and Arduino to beginners |
+ 
+**Education:** BSc in ICT, Rangsit University, 2026. First Class Honours, GPA 3.8.
+ 
+## Recognition
+ 
+- **2nd Runner-Up**, Startup Weekend Women 2026, with Careverse (now Carethia)
+- **Finalist**, SDGs Youth Public Policy Innovation Challenge, leading a team of five
+- **2nd Runner-Up**, university startup competition 2023, leading Skillverse
+ 
